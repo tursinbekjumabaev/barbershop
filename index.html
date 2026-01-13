@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="kaa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BarberShop Pro | Сиздиң стилиңиз</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">BARBER<span>SHOP</span></div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>ЕРКЕКЛЕР УШЫН <br><span>КЕМЕҢГЕР СТИЛЬ</span></h1>
+            <p>Қарақалпақстандағы ең сапалы хызмет көрсеткен шеберлер</p>
+            <a href="#booking" class="btn-main">Жазылыў</a>
+        </div>
+    </header>
+
+    <section class="services">
+        <div class="service-card">
+            <h3>Шаш алыў</h3>
+            <p>Заманаўи ҳәм классикалық стильлер.</p>
+        </div>
+        <div class="service-card active">
+            <h3>Сақал формасы</h3>
+            <p>Сақалға күтим ҳәм дизайн бериў.</p>
+        </div>
+        <div class="service-card">
+            <h3>SPA күтим</h3>
+            <p>Бет терисин тазалаў ҳәм релакс.</p>
+        </div>
+    </section>
+
+    <section id="booking" class="booking-section">
+        <div class="container">
+            <h2>Online Жазылыў</h2>
+            <form id="orderForm" class="cool-form">
+                <div class="input-group">
+                    <input type="text" id="name" placeholder="Толық атыңыз" required>
+                </div>
+                <div class="input-group">
+                    <input type="tel" id="phone" placeholder="+998 XX XXX XX XX" required>
+                </div>
+                <div class="input-group">
+                    <select id="service">
+                        <option value="Classic">Классикалық шаш алыў</option>
+                        <option value="Beard">Сақал дизайны</option>
+                        <option value="Full">Full Service (Бизнестик)</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <input type="datetime-local" id="date" required>
+                </div>
+                <button type="submit" class="submit-btn">ТАСТЫЙЫҚЛАЎ</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

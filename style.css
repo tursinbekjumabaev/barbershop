@@ -1,0 +1,173 @@
+:root {
+    --gold: #d4af37;
+    --dark: #0f0f0f;
+    --gray: #1e1e1e;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--dark);
+    color: var(--white);
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+    padding: 20px;
+    text-align: center;
+    background: rgba(0,0,0,0.8);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+/* Hero Section */
+.hero {
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                url('https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&q=80&w=1000');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 4rem;
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.btn-main {
+    display: inline-block;
+    padding: 15px 40px;
+    background: var(--gold);
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    margin-top: 20px;
+    transition: 0.4s;
+}
+
+.btn-main:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px var(--gold);
+}
+
+/* Services */
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 50px 20px;
+    margin-top: -50px;
+}
+
+.service-card {
+    background: var(--gray);
+    padding: 30px;
+    width: 280px;
+    text-align: center;
+    border-bottom: 4px solid transparent;
+    transition: 0.3s;
+    border-radius: 10px;
+}
+
+.service-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-10px);
+}
+
+.service-card h3 {
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+/* Form */
+.booking-section {
+    padding: 80px 20px;
+    background: #050505;
+}
+
+.booking-section h2 {
+    text-align: center;
+    font-family: 'Bebas Neue';
+    font-size: 3rem;
+    margin-bottom: 40px;
+}
+
+.cool-form {
+    max-width: 500px;
+    margin: 0 auto;
+    background: var(--gray);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+input, select {
+    width: 100%;
+    padding: 15px;
+    background: #2a2a2a;
+    border: 1px solid #333;
+    color: white;
+    border-radius: 8px;
+    outline: none;
+}
+
+input:focus {
+    border-color: var(--gold);
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 18px;
+    background: var(--gold);
+    border: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #b8962d;
+}
+
+/* Mobile Friendly */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2.5rem; }
+    .service-card { width: 100%; }
+}
