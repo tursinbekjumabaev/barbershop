@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BarberShop Pro | Сиздиң стилиңиз</title>
+    <title>BarberShop Pro | Nukus</title>
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -21,20 +21,46 @@
         </div>
     </header>
 
-    <section class="services">
-        <div class="service-card">
-            <h3>Шаш алыў</h3>
-            <p>Заманаўи ҳәм классикалық стильлер.</p>
+    <section class="top-barbers">
+        <div class="section-header">
+            <h2>Top 3 Barberxanalar</h2>
+            <button class="view-all-btn" id="openModal">Hámmesi →</button>
         </div>
-        <div class="service-card active">
-            <h3>Сақал формасы</h3>
-            <p>Сақалға күтим ҳәм дизайн бериў.</p>
-        </div>
-        <div class="service-card">
-            <h3>SPA күтим</h3>
-            <p>Бет терисин тазалаў ҳәм релакс.</p>
+
+        <div class="barber-grid">
+            <div class="barber-card">
+                <div class="badge">Top #1</div>
+                <h3>Gentleman’s Club</h3>
+                <p>⭐️ 5.0 (120+)</p>
+                <button onclick="selectShop('Gentleman’s Club')" class="select-btn">Saylaw</button>
+            </div>
+            <div class="barber-card">
+                <div class="badge">Top #2</div>
+                <h3>Classic Shop</h3>
+                <p>⭐️ 4.9 (95+)</p>
+                <button onclick="selectShop('Classic Shop')" class="select-btn">Saylaw</button>
+            </div>
+            <div class="barber-card">
+                <div class="badge">Top #3</div>
+                <h3>Top Style</h3>
+                <p>⭐️ 4.8 (80+)</p>
+                <button onclick="selectShop('Top Style')" class="select-btn">Saylaw</button>
+            </div>
         </div>
     </section>
+
+    <div id="allBarbersModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3>Nukustegı barlıq barberxanalar</h3>
+            <div class="modal-list">
+                <div class="list-item"><span>Black Star Barber</span> <button onclick="selectShop('Black Star')">Saylaw</button></div>
+                <div class="list-item"><span>Barber King</span> <button onclick="selectShop('Barber King')">Saylaw</button></div>
+                <div class="list-item"><span>Legendary Style</span> <button onclick="selectShop('Legendary')">Saylaw</button></div>
+                <div class="list-item"><span>Nukus Elite</span> <button onclick="selectShop('Nukus Elite')">Saylaw</button></div>
+            </div>
+        </div>
+    </div>
 
     <section id="booking" class="booking-section">
         <div class="container">
@@ -47,10 +73,13 @@
                     <input type="tel" id="phone" placeholder="+998 XX XXX XX XX" required>
                 </div>
                 <div class="input-group">
+                    <input type="text" id="selectedShop" placeholder="Saylanǵan barberxana" readonly>
+                </div>
+                <div class="input-group">
                     <select id="service">
                         <option value="Classic">Классикалық шаш алыў</option>
                         <option value="Beard">Сақал дизайны</option>
-                        <option value="Full">Full Service (Бизнестик)</option>
+                        <option value="Full">Full Service</option>
                     </select>
                 </div>
                 <div class="input-group">

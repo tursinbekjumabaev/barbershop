@@ -22,7 +22,7 @@ body {
 .navbar {
     padding: 20px;
     text-align: center;
-    background: rgba(0,0,0,0.8);
+    background: rgba(0, 0, 0, 0.8);
     position: sticky;
     top: 0;
     z-index: 1000;
@@ -38,11 +38,175 @@ body {
     color: var(--gold);
 }
 
+/* Top Barbers Section - Sizdiń stilińizge maslanǵan */
+.top-barbers {
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    /* Teksttiń tómengi sızızıǵı boyınsha tegislew */
+    margin-bottom: 40px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #333;
+}
+
+.section-header h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3.5rem;
+    color: var(--white);
+    line-height: 1;
+}
+
+/* "Hámmesi" túymesi - btn-main stiline uqsas */
+.view-all-btn {
+    text-decoration: none;
+    color: var(--gold);
+    font-weight: 600;
+    font-size: 0.9rem;
+    border: 1px solid var(--gold);
+    padding: 8px 20px;
+    border-radius: 50px;
+    transition: 0.4s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.view-all-btn:hover {
+    background: var(--gold);
+    color: var(--dark);
+    box-shadow: 0 0 15px var(--gold);
+}
+
+/* Kartochkalar dizaynı */
+.barber-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.barber-card {
+    background: var(--gray);
+    padding: 40px 30px;
+    border-radius: 15px;
+    text-align: center;
+    position: relative;
+    transition: 0.4s;
+    border: 1px solid transparent;
+}
+
+.barber-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold);
+}
+
+.badge {
+    color: var(--gold);
+    font-family: 'Bebas Neue';
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.barber-card h3 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    font-family: 'Bebas Neue';
+    letter-spacing: 1px;
+}
+
+.barber-card p {
+    color: #bbb;
+    margin-bottom: 20px;
+}
+
+.status {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: #4caf50;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.status::before {
+    content: '';
+    width: 8px;
+    height: 8px;
+    background-color: #4caf50;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+/* Mobil variant */
+@media (max-width: 768px) {
+    .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .section-header h2 {
+        font-size: 2.5rem;
+    }
+}
+
+/* Modal stili */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.modal-content {
+    background-color: #1a1a1a;
+    color: white;
+    margin: 10% auto;
+    padding: 20px;
+    width: 80%;
+    max-width: 500px;
+    border-radius: 15px;
+    border: 1px solid #d4af37;
+}
+
+.close-btn {
+    float: right;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.barber-item {
+    border-bottom: 1px solid #333;
+    padding: 15px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.barber-item button {
+    background: #d4af37;
+    border: none;
+    padding: 5px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
 /* Hero Section */
 .hero {
     height: 80vh;
-    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
-                url('https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&q=80&w=1000');
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+        url('https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&q=80&w=1000');
     background-size: cover;
     background-position: center;
     display: flex;
@@ -129,14 +293,15 @@ body {
     background: var(--gray);
     padding: 40px;
     border-radius: 20px;
-    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
 }
 
 .input-group {
     margin-bottom: 20px;
 }
 
-input, select {
+input,
+select {
     width: 100%;
     padding: 15px;
     background: #2a2a2a;
@@ -168,6 +333,11 @@ input:focus {
 
 /* Mobile Friendly */
 @media (max-width: 768px) {
-    .hero h1 { font-size: 2.5rem; }
-    .service-card { width: 100%; }
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .service-card {
+        width: 100%;
+    }
 }
